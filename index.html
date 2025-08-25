@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CeoramzTraders Analyzer</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="social.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1 class="header-ceo">CEORAMZ ANALYSIS TOOL</h1>
+    <div class="social-links">
+      <a
+        href="https://www.youtube.com/@DjRamz254thegameattacker"
+        target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" />
+        YouTube</a
+      >
+      <a href="https://www.facebook.com/roberto.nyaundi.7" target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/1384/1384053.png" />
+        Facebook</a
+      >
+      <a href="https://wa.me/254757261120" target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/1384/1384055.png" />
+        WhatsApp</a
+      >
+      <a href="https://www.tiktok.com/@ceoramz" target="_blank"
+        ><img src="https://cdn-icons-png.flaticon.com/512/3046/3046126.png" />
+        TikTok</a
+      >
+    </div>
+
+    <div class="controls">
+      <label
+        >Tick Count:
+        <input type="number" id="tickCount" value="100" min="1" max="1000"
+      /></label>
+      <label
+        >Signal %:
+        <input type="number" id="threshold" value="60" min="1" max="100"
+      /></label>
+      <label
+        >Contract:
+        <select id="contractType">
+          <option value="evenodd">Even/Odd</option>
+          <option value="overunder">Over/Under</option>
+          <option value="risefall">Rise/Fall</option>
+        </select>
+      </label>
+      <label
+        >Pattern:
+        <select id="patternLength">
+          <option value="2">2-Digit</option>
+          <option value="3">3-Digit</option>
+        </select>
+      </label>
+      <label
+        >Market:
+        <select id="marketGroup">
+          <option value="vol">Volatility</option>
+          <option value="bull">Bull</option>
+          <option value="bear">Bear</option>
+          <option value="jump">Jump</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="volGrid" class="row"></div>
+    <script src="main.js"></script>
+  </body>
+</html>
