@@ -212,7 +212,7 @@ function connectVolatility(symbol) {
       JSON.stringify({
         ticks_history: symbol,
         style: "ticks",
-        count: 100,
+        count: tickcount,
         end: "latest",
         subscribe: 1,
       })
@@ -224,7 +224,7 @@ function connectVolatility(symbol) {
       const tick = parseFloat(data.tick.quote);
       const digit = parseInt(tick.toFixed(2).slice(-1));
       if (!isNaN(digit)) {
-        if (ticks.length >= 200) ticks.shift();
+        if (ticks.length >= 4000) ticks.shift();
         ticks.push(digit);
         ticksMap[symbol] = ticks;
         updateVolContainer(symbol, ticks);
@@ -248,3 +248,4 @@ function updateAll() {
 }
 
 loadGroup(currentGroup);
+
